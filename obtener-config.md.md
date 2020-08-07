@@ -15,3 +15,5 @@ Yo he cambiado `access1..4` a `discard` y `lan_ssh` a `allow`
 
 Para deshabilitar tr-069 hay que poner una dirección del servidor ficticia, o incluso poner la
 dirección de nuestro propio servidor para interceptar los comandos. No estoy seguro de que funcione.
+
+[Continuar](descifrar-config.md)
