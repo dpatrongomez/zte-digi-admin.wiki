@@ -24,3 +24,5 @@ Durante la fase inicial el usuario/password PPPoE son `digiuser@digi`/`123456`
 Para el siguiente paso hay que quitar la redirección a mitmproxy
 
 `iptables -t nat -D PREROUTING -p tcp --dest 188.26.208.7 -j REDIRECT --to-port 8080`
+
+[Continuar](simula-tr069.md)
