@@ -29,7 +29,7 @@ Naturalmente, a los dos días de publicar este procedimiento, digi parcheará el
 
 # Vlanes con network-manager
 No voy a explicar como crear vlanes con network-manager (duckduckgo y google te ayudarán), solo ten en cuenta que la sessión PPPoE usa la vlan20 y que es **muy importante** marcar la opción de reordenar las cabeceras, si no la sesión PPPoE no se establece.
-![reordenar cabeceras](vlan-screenshot.png)
+[[images/vlan-screenshot.png]]
 
 Supongo que se tendrá que activar la misma opción, sea cual sea el metodo que uses para crear las vlanes.
  
