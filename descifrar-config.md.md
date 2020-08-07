@@ -8,3 +8,5 @@ Primero hay que seguir las instrucciones para instalar [zte-config-utility](http
 
 (usando el numero de serie del router en lugar de `ZTEXXXXXXXXXXXX`).
 
+[Continuar](crear-config.md)
+
