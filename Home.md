@@ -35,3 +35,5 @@ No voy a explicar como crear vlanes con network-manager (duckduckgo y google te 
 Supongo que se tendrá que activar la misma opción, sea cual sea el metodo que uses para crear las vlanes.
  
  He creado una vlan por tarjeta con los nombres _vlan20_ y _vlan20usb_ sobre las dos interfaces ethernet que he usado, la primera para conectar con la ont y la segunda con el router.
+
+En teoría se debería poder hacer (casi) todo con solo una tarjeta de red, en este caso hay que omitir los pasos 2 y 3, pero yo no lo he hecho así y no puedo asegurar que funcione.
