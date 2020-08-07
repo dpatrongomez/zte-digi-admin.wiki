@@ -47,3 +47,5 @@ Si todo va bien, al cabo de un rato el router conecta y podremos ver el usuario 
 ```
 
 Se puede usar wireshark sobre las dos interfaces (la física y la vlan) para detectar eventuales problemas.
+
+[Continuar](conectar.md)
