@@ -1,4 +1,7 @@
-# establecer conexión PPPoE con una tarjeta ethernet (opcional)
+# establecer conexión PPPoE con una tarjeta ethernet
+
+Si no te interesa capturar la comunicación entre el router y el servidor tr-069 de digi, o solo dispones de una tarjeta de red,
+puedes saltar este paso y el siguiente. Personalmente no he comprobado si el resto de pasos funcionan con solo una tarjeta de red.
 
 Hay que usar estos ficheros de configuración
 
