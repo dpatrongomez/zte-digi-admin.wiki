@@ -16,9 +16,9 @@ Todos mis experimentos han sido con **kubuntu 19.10**, pero debería funcionar, 
 # Procedimiento
 El procedimiento consiste en:
 
-1. [simular un servidor PPPoE para obtener la password PPPoE (opcional)](simula-pppoe.md)
-1. [establecer conexión PPPoE con una tarjeta ethernet (opcional)](conectar.md)
-1. [capturar la comunicación con el servidor tr-069 de digi (opcional)](capturar.md)
+1. [simular un servidor PPPoE para obtener la password PPPoE](simula-pppoe.md)
+1. [establecer conexión PPPoE con una tarjeta ethernet](conectar.md)
+1. [capturar la comunicación con el servidor tr-069 de digi](capturar.md)
 1. [simular el servidor tr-069 de digi para establecer la password de admin del router](simula-tr069.md)
 1. [entrar el en router con password de admin y obtener el fichero config.bin](obtener-config.md)
 1. [descifrar el fichero config.bin](descifrar-config.md) (ojo, este fichero **no** tiene ningún parámetro voip, tampoco la password)
