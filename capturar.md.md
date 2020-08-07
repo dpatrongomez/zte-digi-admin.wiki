@@ -12,7 +12,14 @@ Arracamos el servidor PPPoE
 
 `pppoe-server -C ftth -L 10.0.0.1 -I vlan20usb -p /etc/ppp/allip -F`
 
-y podremos ver la comunicación en mitmproxy. No tiene mucha utilidad, la verdad. Si se hace un reset de fábrica al router se ve algo más pero no llega a provisionar del todo.
+y podremos ver la comunicación en mitmproxy. No tiene mucha utilidad, la verdad.
+
+# reset de fábrica
+
+Si se hace un reset de fábrica al router se ve algo más pero no llega a provisionar del todo.
+Durante la fase inicial el usuario/password PPPoE son `digiuser@digi`/`123456`
+
+# quitar la redirección
 
 Para el siguiente paso hay que quitar la redirección a mitmproxy
 
