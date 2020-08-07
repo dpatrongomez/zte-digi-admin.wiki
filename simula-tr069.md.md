@@ -217,3 +217,5 @@ Si queremos leer uno o más parámetros (es solo un ejemplo)
 </SOAP-ENV:Envelope>
 ```
 Pero no os hagaís ilusiones: las password siempre salen vacías.
+
+[Continuar](obtener-config.md)
