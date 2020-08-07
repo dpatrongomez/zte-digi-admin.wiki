@@ -1,5 +1,5 @@
 ### pasos
-[inicio](Home)
+0. [inicio](Home)
 
 1. [simular un servidor PPPoE para obtener la password PPPoE](simula-pppoe.md)
 1. [establecer conexión PPPoE con una tarjeta ethernet](conectar.md)
