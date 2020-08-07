@@ -1,4 +1,7 @@
-# capturar la comunicación con el servidor tr-069 de digi (opcional)
+# capturar la comunicación con el servidor tr-069 de digi
+
+Si no te interesa capturar la comunicación entre el router y el servidor tr-069 de digi, o solo dispones de una tarjeta de red,
+puedes saltar este paso y el anterior. Personalmente no he comprobado si el resto de pasos funcionan con solo una tarjeta de red.
 
 Arrancamos mitmproxy
 
