@@ -29,4 +29,35 @@ Después se descifra igual que el config.bin
 
 y ahí sí que están todos los parámetros.
 
+# sendcmd
+
+El comando sendcmd permite leer la configuración, pero tampoco enseña las contraseñas.
+
+`sendcmd 1 DB p`  visualiza la lista de las tablas de configuración
+
+`sendcmd 1 DB p TelnetCfg` visualiza la configuración de telnet (los asteriscos no los he puesto yo, sale tal cual).
+
+```
+<Tbl name="TelnetCfg" RowCount="1">
+        <Row No="0">
+                <DM name="TS_Enable" val="1"/>
+                <DM name="Wan_Enable" val="0"/>
+                <DM name="Lan_Enable" val="0"/>
+                <DM name="TS_Port" val="23"/>
+                <DM name="TS_UName" val="***"/>
+                <DM name="TS_UPwd" val="***"/>
+                <DM name="Max_Con_Num" val="5"/>
+                <DM name="Max_Auth_Tries" val="30000"/>
+                <DM name="Auth_Lock_Time" val="1"/>
+                <DM name="ProcType" val="0"/>
+                <DM name="Level" val="2"/>
+                <DM name="DSCPRemark" val="-1"/>
+                <DM name="VLanPrioRemark" val="-1"/>
+                <DM name="QueueNum" val="-1"/>
+        </Row>
+</Tbl>
+```
+
+# colorin colorado
+
 Y colorin colorado, este cuento se ha acabado (o no, no os he contado todo amiguitos....)
