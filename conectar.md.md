@@ -41,3 +41,5 @@ Con la conexión establecida ejecutamos
 `sysctl -w net.ipv4.ip_forward=1` (para asegurar que el routing funcione)
 
 `iptables -t nat -A POSTROUTING -o ppp0 -j MASQUERADE` (para hacer nat y dar servicio después al router)
+
+[Continuar](capturar.md)
