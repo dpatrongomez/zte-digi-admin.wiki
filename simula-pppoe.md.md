@@ -1,4 +1,4 @@
-# simular un servidor PPPoE para obtener la password PPPoE (opcional)
+# simular un servidor PPPoE para obtener la password PPPoE
 
 hay que usar estos ficheros de configuración:
 
