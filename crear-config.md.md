@@ -36,3 +36,5 @@ Después creamos un nuevo config
 y lo enviamos al router en la sección `Management & diagnosis`, `System management`, `User configuration management`.
 
 si todo va bien el router rearrancará y podremos acceder por telnet con el usuario y password que acabamos de ajustar.
+
+[Continuar](obtener-db_user_cfg.md)
