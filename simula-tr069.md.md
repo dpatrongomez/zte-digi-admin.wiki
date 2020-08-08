@@ -173,6 +173,12 @@ para que las peticiones vayan a nuestro servidor en lugar que al de digi:
 
 `iptables -t nat -A PREROUTING -p tcp --dest 188.26.208.7 -j REDIRECT --to-port 9191`
 
+Si solo dispones de una tarjeta de red y has seguido las instrucciones del [primer paso](simula-pppoe.md) para usar dnsmasq, esta redirección no 
+hace falta.
+
+**_OJO: no he comprobado si esta segunda opción funciona_**
+
+
 ## forzar una conexión
 
 La manera más sencilla de forzar una conexión es parar el servidor PPPoE y volverlo a arrancar. En el log de lighttp podremos ver si el 
