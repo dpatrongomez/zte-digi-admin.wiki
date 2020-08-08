@@ -21,6 +21,12 @@ logfile /var/log/pppoe-server.log
 show-password
 
 ``` 
+Si solo dispones de una tarjeta de red y no te interesa capturar el trafico con el servidor tr-069 de digi puedes:
+
+* poner solo una linea `ms-dns` que apunte a 10.0.0.1
+* instalar **dnsmasq** y configurarlo para que responda 10.0.0.1 a la petición tr069-1.s.digimobil.es (`address=/tr069-1.s.digimobil.es/10.0.0.1`)
+
+**_OJO: no he comprobado si esta segunda opción funciona_**
 
 `/etc/ppp/allip`
 
