@@ -46,7 +46,7 @@ Después hay que conectar el router a la tarjeta ethernet, activar con network-m
 
 (donde vlan20usb corresponde a la vlan de la tarjeta conectada).
 
-Si todo va bien, al cabo de un rato el router conecta y podremos ver el usuario y la contraseña en el fichero /var/log/pppoe-server.log, y entonces paramos el servidor con CTRL+C y cambiamos el contenido de `/etc/ppp/pap-secrets` con
+Si todo va bien, al cabo de un rato el router conecta y podremos ver el usuario y la contraseña en el fichero `/var/log/pppoe-server.log`, y entonces paramos el servidor con CTRL+C y cambiamos el contenido de `/etc/ppp/pap-secrets` con
 
 ```
 "xxxxxxx@digi" * "password" *
