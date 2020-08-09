@@ -203,7 +203,7 @@ Si queremos saber los parámetros que se pueden ajustar, usaremos este `/etc/lig
 </SOAP-ENV:Envelope>
 ```
 
-en `req3` tendremos la lista de parámetros.
+en `req3` tendremos la [lista de parámetros](https://github.com/olivluca/zte-digi-admin/blob/master/lista_parametros).
 
 Si queremos leer uno o más parámetros (es solo un ejemplo)
 
