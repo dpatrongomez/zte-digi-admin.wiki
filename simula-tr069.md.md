@@ -6,7 +6,7 @@ La comunicación siempre es activada desde el router:
 1. El servidor envía comandos al router en la respuesta (o nada si no hay más comandos para ejecutar)
 1. El router hace una nueva petición con el resultado del comando y se repite el proceso desde el punto 2
 
-[Aquí puedes encontrar la documentación completa del protocolo](https://www.broadband-forum.org/download/TR-069_Amendment-2.pdf) (solo para estómagos fuertes).
+[Aquí puedes encontrar la documentación completa del protocolo](https://www.broadband-forum.org/technical/download/TR-069_Amendment-6_Corrigendum-1.pdf) (solo para estómagos fuertes) y [más información](https://cwmp-data-models.broadband-forum.org/).
 
 Nuestro objetivo es enviar un comando que ajuste la password de admin.
 
