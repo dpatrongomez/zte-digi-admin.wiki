@@ -1,5 +1,5 @@
 # zte-digi
-Como obtener acceso telnet y password voip en el ZTE H298A de digi (fimware T12)
+Como obtener acceso admin, telnet y credenciales voip en el ZTE H298A de digi (fimware T12)
 
 
 # Entorno
