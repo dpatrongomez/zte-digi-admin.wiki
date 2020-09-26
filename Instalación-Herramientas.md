@@ -1,6 +1,7 @@
 # Instalar herramientas necesarias
 En mi caso voy a enseñar como instalar todas las herramientas necesarias desde la consola para llevar a cabo el tutorial en un **Kubuntu 20.04.1 LTS**.
-Si quieres instalar todo lo necesario con el script **install.sh** debes ejecutar lo siguiente:
+
+Si no te quieres complicar puedes instalar todo lo necesario con el script **install.sh**. Para ello, debes ejecutar los siguientes comandos:
 1. Damos permiso de ejecución
 `chmod +x ./install.sh`
 2. Ejecutamos el script con permisos de root
