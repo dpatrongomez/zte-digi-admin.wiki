@@ -1,6 +1,6 @@
 ### pasos
 0. [inicio](Home)
-0. [instalacion](Instalación-Herramientas)
+0. [instalación](Instalación-Herramientas)
 1. [simular un servidor PPPoE para obtener la password PPPoE](simula-pppoe.md)
 1. [establecer conexión PPPoE con una tarjeta ethernet](conectar.md)
 1. [capturar la comunicación con el servidor tr-069 de digi](capturar.md)
